@@ -1,126 +1,445 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ProStick: WhatsApp sticker maker with sound</title>
-<meta name="description" content="Make photo, animated and sound stickers for WhatsApp on Android. Free APK download.">
-<link rel="icon" href="data:image/webp;base64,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">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#F4F8F5;--ink:#10231A;--muted:#566B60;--green:#16A34A;--deep:#0F3D2A;--soft:#DCF5E6}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Poppins,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden}
-.wrap{max-width:1040px;margin:auto;padding:0 22px}
-nav{display:flex;align-items:center;gap:12px;padding:18px 0;font-weight:800;font-size:1.2rem}
-nav img{width:40px;height:40px;border-radius:11px}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:34px 0 70px}
-h1{font-size:clamp(2.7rem,8vw,5.2rem);line-height:1.02;font-weight:800;letter-spacing:-.035em;color:var(--deep)}
-h2{font-size:clamp(1.7rem,4.5vw,2.5rem);color:var(--deep);line-height:1.2;margin-bottom:22px}
-.lead{margin:20px 0 30px;font-size:1.1rem;color:var(--muted);max-width:28em}
-.dl{position:relative;display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;font-size:1.1rem;padding:18px 40px;border-radius:20px;box-shadow:0 14px 30px #16a34a55;transition:transform .2s}
-.dl:hover{transform:translateY(-3px)}
-.dl:active{transform:scale(.97)}
-.dl::after{content:"";position:absolute;top:0;right:0;width:0;height:0;border-radius:0 0 0 12px;background:linear-gradient(225deg,var(--bg) 50%,#e8f8ee 50%,#8fd3a8);transition:.25s;width:20px;height:20px}
-.dl:hover::after{width:30px;height:30px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
-.small{font-size:.85rem;color:var(--muted);margin-top:14px}
-.sheet{background:var(--deep);border-radius:36px;padding:26px;color:#fff;text-align:center}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
-.st{position:relative;aspect-ratio:1;border:5px solid #fff;border-radius:30px;font-size:clamp(3rem,11vw,4.6rem);cursor:pointer;background:#bff0cf;animation:bob 3.4s ease-in-out infinite}
-.st:nth-child(2){background:#ffe59a;animation-delay:-.8s}
-.st:nth-child(3){background:#ffc6d9;animation-delay:-1.6s}
-.st:nth-child(4){background:#c5ddff;animation-delay:-2.4s}
-.st::before{content:"♪";position:absolute;top:6px;left:8px;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-size:15px;line-height:28px}
-.st.on{animation:pop .6s}
-@keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}
-@keyframes pop{30%{transform:scale(1.18) rotate(-9deg)}60%{transform:scale(.94) rotate(7deg)}}
-section{padding:55px 0}
-.kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.kinds div{background:#fff;padding:26px;border-radius:26px}
-.kinds div:first-child{background:var(--soft)}
-h3{font-size:1.15rem;margin-bottom:6px}
-p{color:var(--muted)}
-.sheet p{color:#cfe9da;font-size:.9rem}
-ol{list-style:none;counter-reset:s;display:grid;gap:12px}
-ol li{counter-increment:s;display:flex;gap:16px;align-items:center;background:#fff;padding:16px 20px;border-radius:20px}
-ol li::before{content:counter(s);flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:600}
-details{border-bottom:2px solid var(--soft);padding:16px 0}
-summary{cursor:pointer;font-weight:600}
-details p{padding-top:8px}
-.end{background:var(--deep);border-radius:36px;text-align:center;padding:50px 22px}
-.end h2{color:#fff}
-.end .dl::after{display:none}
-footer{padding:34px 0;font-size:.82rem;color:var(--muted);text-align:center}
-@media(max-width:780px){.hero,.kinds{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d0b">
+  <title>ProStick — Stickers with personality</title>
+  <meta name="description" content="Create photo, animated and sound stickers for WhatsApp on Android with ProStick.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080d0b;
+      --panel: #101814;
+      --panel-2: #141f19;
+      --line: rgba(218,255,230,.11);
+      --text: #f1f8f2;
+      --muted: #9aa99e;
+      --green: #b6ff5c;
+      --green-2: #75e84a;
+      --mint: #d9ffd0;
+      --radius: 26px;
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 78% 8%, rgba(98,226,89,.11), transparent 31rem),
+        radial-gradient(ellipse at 5% 38%, rgba(91,190,127,.07), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: "DM Sans", system-ui, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      opacity: .12;
+      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: linear-gradient(to bottom, black, transparent 75%);
+    }
+    a { color: inherit; text-decoration: none; }
+    button { color: inherit; font: inherit; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      border-bottom: 1px solid rgba(255,255,255,.07);
+      background: rgba(8,13,11,.78); backdrop-filter: blur(18px);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font: 700 1.25rem "Space Grotesk", sans-serif; letter-spacing: -.04em; }
+    .brand-mark {
+      width: 38px; aspect-ratio: 1; border-radius: 12px; display: grid; place-items: center;
+      color: #091008; background: linear-gradient(145deg, #d7ff8c, #73df4b);
+      box-shadow: 0 5px 24px rgba(151,255,93,.2);
+    }
+    .brand-mark svg { width: 23px; height: 23px; }
+    .nav-links { display: flex; align-items: center; gap: 32px; color: #b7c4ba; font-size: .91rem; }
+    .nav-links a { transition: color .2s; }
+    .nav-links a:hover { color: var(--green); }
+    .nav-actions { display: flex; align-items: center; gap: 12px; }
+    .menu-toggle { display: none; width: 42px; height: 42px; border: 1px solid var(--line); background: var(--panel); border-radius: 12px; cursor: pointer; }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 10px;
+      min-height: 50px; padding: 0 21px; border-radius: 14px; border: 1px solid transparent;
+      font-weight: 700; font-size: .94rem; cursor: pointer; transition: transform .22s, box-shadow .22s, background .22s, border-color .22s;
+    }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-primary { color: #10170d; background: var(--green); box-shadow: 0 8px 30px rgba(182,255,92,.16); }
+    .btn-primary:hover { background: #caff83; box-shadow: 0 12px 36px rgba(182,255,92,.25); }
+    .btn-ghost { border-color: var(--line); background: rgba(255,255,255,.035); color: var(--text); }
+    .btn-ghost:hover { border-color: rgba(182,255,92,.4); background: rgba(182,255,92,.06); }
+    .btn svg { width: 18px; height: 18px; }
+    .hero { min-height: 690px; display: grid; grid-template-columns: 1.02fr .98fr; align-items: center; gap: 48px; padding-block: 76px 90px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px; padding: 7px 12px;
+      border: 1px solid rgba(182,255,92,.2); border-radius: 999px; color: #d4f7b6;
+      background: rgba(182,255,92,.055); font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+    }
+    .eyebrow i { width: 7px; height: 7px; background: var(--green); border-radius: 50%; box-shadow: 0 0 12px var(--green); }
+    h1, h2, h3 { font-family: "Space Grotesk", sans-serif; letter-spacing: -.045em; }
+    h1 { max-width: 700px; margin-top: 25px; font-size: clamp(3.4rem, 7.4vw, 6.6rem); line-height: .98; font-weight: 700; }
+    h1 span { color: var(--green); }
+    .hero-copy { max-width: 540px; margin-top: 24px; color: #a9b8ad; font-size: clamp(1rem, 1.6vw, 1.14rem); line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 34px; }
+    .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 19px; color: #7f9185; font-size: .82rem; }
+    .hero-note svg { width: 15px; height: 15px; color: var(--green); }
+    .visual { min-height: 500px; position: relative; display: grid; place-items: center; isolation: isolate; }
+    .visual-glow { position: absolute; width: 390px; height: 390px; border-radius: 50%; background: rgba(123,237,80,.13); filter: blur(70px); z-index: -1; }
+    .orbit { position: absolute; width: min(100%, 480px); aspect-ratio: 1; border: 1px solid rgba(188,255,167,.12); border-radius: 50%; animation: rotate 32s linear infinite; }
+    .orbit::before, .orbit::after { content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--green); box-shadow: 0 0 20px var(--green); }
+    .orbit::before { top: 12%; left: 18%; } .orbit::after { bottom: 15%; right: 13%; width: 6px; height: 6px; }
+    .phone {
+      width: min(290px, 72vw); aspect-ratio: .56; padding: 10px; border-radius: 38px;
+      border: 1px solid rgba(255,255,255,.22); background: linear-gradient(145deg, #29372e, #0e1511 38%, #202d24);
+      box-shadow: 0 38px 100px rgba(0,0,0,.55), inset 0 0 0 2px rgba(255,255,255,.04);
+      transform: rotate(-5deg); animation: phoneFloat 6s ease-in-out infinite;
+    }
+    .phone-screen { height: 100%; border-radius: 29px; overflow: hidden; background: #101912; padding: 20px 15px; position: relative; }
+    .phone-top { display: flex; justify-content: space-between; color: #a8b8aa; font-size: .62rem; margin-bottom: 22px; }
+    .phone-title { font: 700 1.18rem "Space Grotesk"; }
+    .phone-sub { color: #8fa092; font-size: .65rem; margin-top: 3px; }
+    .phone-tabs { display: flex; gap: 7px; margin: 17px 0; }
+    .phone-tabs span { font-size: .57rem; padding: 5px 9px; border-radius: 99px; background: #1b2a1e; color: #aab8aa; }
+    .phone-tabs span:first-child { color: #14200e; background: var(--green); }
+    .sticker-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .sticker {
+      aspect-ratio: 1; border-radius: 17px; display: grid; place-items: center; font-size: 3.1rem;
+      position: relative; box-shadow: inset 0 0 0 1px rgba(255,255,255,.2);
+    }
+    .sticker:nth-child(1) { background: linear-gradient(145deg,#d9ffab,#8fdf72); }
+    .sticker:nth-child(2) { background: linear-gradient(145deg,#ffe7a1,#f5a94f); }
+    .sticker:nth-child(3) { background: linear-gradient(145deg,#ffc6d8,#ef83a9); }
+    .sticker:nth-child(4) { background: linear-gradient(145deg,#c9d9ff,#8cafff); }
+    .sticker small { position: absolute; right: 8px; top: 7px; font-size: .7rem; }
+    .phone-bottom { position: absolute; bottom: 14px; left: 15px; right: 15px; padding: 11px; text-align: center; border-radius: 13px; background: var(--green); color: #14200e; font-size: .67rem; font-weight: 800; }
+    .float-card {
+      position: absolute; display: flex; align-items: center; gap: 10px; padding: 12px 15px;
+      border: 1px solid rgba(255,255,255,.13); border-radius: 16px; background: rgba(20,31,24,.85);
+      box-shadow: 0 18px 50px rgba(0,0,0,.28); backdrop-filter: blur(12px); animation: drift 5s ease-in-out infinite;
+    }
+    .float-card strong { display: block; font-size: .78rem; }
+    .float-card small { color: #93a497; font-size: .68rem; }
+    .float-icon { width: 37px; height: 37px; display: grid; place-items: center; border-radius: 12px; background: rgba(182,255,92,.12); font-size: 1.2rem; }
+    .float-one { top: 15%; left: -2%; } .float-two { bottom: 16%; right: -1%; animation-delay: -2s; }
+    .sound-wave { display: flex; align-items: center; gap: 3px; height: 22px; }
+    .sound-wave i { display: block; width: 3px; border-radius: 5px; background: var(--green); animation: wave .8s ease-in-out infinite alternate; }
+    .sound-wave i:nth-child(1),.sound-wave i:nth-child(7){height:7px}
+    .sound-wave i:nth-child(2),.sound-wave i:nth-child(6){height:14px;animation-delay:.15s}
+    .sound-wave i:nth-child(3),.sound-wave i:nth-child(5){height:19px;animation-delay:.3s}
+    .sound-wave i:nth-child(4){height:11px;animation-delay:.1s}
+    .trust-row { display: flex; align-items: center; gap: 25px; flex-wrap: wrap; padding: 0 0 52px; color: #87978b; font-size: .82rem; }
+    .trust-row strong { color: #c5d2c8; font-weight: 600; }
+    .trust-item { display: inline-flex; align-items: center; gap: 8px; }
+    .trust-item svg { width: 16px; color: var(--green); }
+    section { padding-block: 100px; }
+    .section-head { max-width: 650px; margin-bottom: 42px; }
+    .kicker { color: var(--green); font-size: .76rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    h2 { margin-top: 12px; font-size: clamp(2.3rem, 5vw, 3.8rem); line-height: 1.08; }
+    .section-desc { margin-top: 16px; color: var(--muted); max-width: 560px; }
+    .feature-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+    .feature {
+      min-height: 245px; padding: 27px; border: 1px solid var(--line); border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+      transition: transform .25s, border-color .25s, background .25s;
+    }
+    .feature:hover { transform: translateY(-7px); border-color: rgba(182,255,92,.35); background: rgba(182,255,92,.045); }
+    .feature-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; background: rgba(182,255,92,.1); color: var(--green); margin-bottom: 25px; }
+    .feature-icon svg { width: 23px; height: 23px; }
+    h3 { font-size: 1.28rem; }
+    .feature p { margin-top: 9px; color: var(--muted); font-size: .92rem; }
+    .showcase { display: grid; grid-template-columns: .9fr 1.1fr; gap: 58px; align-items: center; }
+    .showcase-art {
+      min-height: 410px; display: grid; place-items: center; position: relative; overflow: hidden;
+      border: 1px solid var(--line); border-radius: 32px;
+      background: radial-gradient(circle at 50% 48%, rgba(139,255,102,.15), transparent 55%), #101812;
+    }
+    .showcase-art::before { content:""; position:absolute; width:280px; height:280px; border:1px dashed rgba(182,255,92,.25); border-radius:50%; }
+    .big-sticker { position: relative; z-index: 1; font-size: clamp(7rem, 17vw, 11rem); filter: drop-shadow(0 25px 30px rgba(0,0,0,.3)); animation: bob 4s ease-in-out infinite; }
+    .spark { position: absolute; color: var(--green); font-size: 1.4rem; }
+    .spark.a { top: 19%; left: 23%; } .spark.b { right: 20%; top: 28%; font-size: 1rem; } .spark.c { bottom: 19%; left: 26%; }
+    .showcase-copy p { color: var(--muted); margin-top: 16px; }
+    .check-list { list-style: none; display: grid; gap: 13px; margin-top: 25px; }
+    .check-list li { display: flex; align-items: flex-start; gap: 11px; color: #c5d2c8; font-size: .93rem; }
+    .check-list svg { flex: 0 0 18px; width: 18px; color: var(--green); margin-top: 3px; }
+    .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; counter-reset: step; }
+    .step { counter-increment: step; padding: 25px; border-radius: 22px; border: 1px solid var(--line); background: var(--panel); }
+    .step::before { content: "0" counter(step); display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 13px; color: #15200f; background: var(--green); font: 700 1rem "Space Grotesk"; margin-bottom: 23px; }
+    .step p { margin-top: 8px; color: var(--muted); font-size: .9rem; }
+    .privacy {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 35px; align-items: center;
+      padding: 38px; border: 1px solid rgba(182,255,92,.18); border-radius: 30px;
+      background: linear-gradient(120deg, rgba(182,255,92,.08), rgba(255,255,255,.02));
+    }
+    .privacy h2 { font-size: clamp(2rem,4vw,3rem); }
+    .privacy p { color: var(--muted); margin-top: 14px; }
+    .privacy-points { display: grid; gap: 13px; }
+    .privacy-points div { display: flex; gap: 12px; align-items: center; padding: 13px 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(7,13,9,.35); color: #d1ded4; font-size: .9rem; }
+    .privacy-points svg { width: 18px; color: var(--green); flex: 0 0 18px; }
+    .faq { max-width: 820px; }
+    .faq details { border-bottom: 1px solid var(--line); padding: 20px 0; }
+    .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; cursor: pointer; list-style: none; font-weight: 700; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; color: var(--green); font-size: 1.5rem; font-weight: 400; transition: transform .2s; }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq details p { max-width: 700px; padding-top: 12px; color: var(--muted); font-size: .93rem; }
+    .final-cta {
+      position: relative; overflow: hidden; text-align: center; padding: 76px 25px;
+      border: 1px solid rgba(182,255,92,.2); border-radius: 34px;
+      background: radial-gradient(ellipse at 50% 120%, rgba(182,255,92,.18), transparent 55%), #111a14;
+    }
+    .final-cta::before,.final-cta::after { content:""; position:absolute; width:180px; height:180px; border:1px solid rgba(182,255,92,.12); border-radius:50%; }
+    .final-cta::before { left:-80px; top:-80px; } .final-cta::after { right:-70px; bottom:-100px; width:250px; height:250px; }
+    .final-cta h2 { max-width: 700px; margin: 0 auto; }
+    .final-cta p { margin: 16px auto 27px; color: var(--muted); max-width: 500px; }
+    footer { padding: 35px 0 42px; color: #829187; font-size: .82rem; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a:hover { color: var(--green); }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    @keyframes rotate { to { transform: rotate(360deg); } }
+    @keyframes phoneFloat { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-14px) rotate(-3deg); } }
+    @keyframes drift { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    @keyframes wave { to { transform: scaleY(.45); } }
+    @keyframes bob { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-13px) rotate(4deg); } }
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr 1fr; gap: 18px; }
+      .float-one { left: -5%; } .float-two { right: -5%; }
+      .feature-grid { grid-template-columns: repeat(2,1fr); }
+      .showcase { gap: 30px; }
+    }
+    @media (max-width: 700px) {
+      .container { width: min(100% - 36px, var(--max)); }
+      .nav { min-height: 68px; }
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-actions .btn { display: none; }
+      .nav-links {
+        display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 18px 24px 22px;
+        background: rgba(8,13,11,.97); border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 0; }
+      .hero { display: flex; flex-direction: column; align-items: stretch; padding-block: 65px 55px; gap: 10px; }
+      h1 { font-size: clamp(3.5rem, 16vw, 5.2rem); }
+      .visual { min-height: 450px; margin-top: 10px; }
+      .phone { width: 245px; }
+      .orbit { width: 350px; }
+      .float-one { left: 0; top: 13%; } .float-two { right: 0; bottom: 12%; }
+      .trust-row { padding-bottom: 25px; gap: 15px 22px; }
+      section { padding-block: 72px; }
+      .feature-grid, .steps { grid-template-columns: 1fr; }
+      .feature { min-height: auto; }
+      .showcase { grid-template-columns: 1fr; }
+      .showcase-art { min-height: 330px; order: 2; }
+      .privacy { grid-template-columns: 1fr; padding: 26px; }
+      .final-cta { padding: 60px 20px; }
+    }
+    @media (max-width: 390px) {
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn { width: 100%; }
+      .float-card { padding: 9px 11px; }
+      .float-one { left: -5px; } .float-two { right: -5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-<nav><img src="data:image/webp;base64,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" alt="">ProStick</nav>
-<main>
-<div class="hero">
-  <div>
-    <h1>Stickers that speak.</h1>
-    <p class="lead">Turn a video into a WhatsApp sticker that moves and plays its own sound. Make animated and photo stickers too.</p>
-    <a class="dl apk">Download APK</a>
-    <p class="small">Version 1.0, for Android 7.0 and newer. Sticker sounds need a recent WhatsApp.</p>
-  </div>
-  <div class="sheet">
-    <div class="grid">
-      <button class="st" data-n="523" aria-label="Play cat sound">🐱</button>
-      <button class="st" data-n="659" aria-label="Play party sound">🥳</button>
-      <button class="st" data-n="392" aria-label="Play love sound">😍</button>
-      <button class="st" data-n="784" aria-label="Play laugh sound">😂</button>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="ProStick home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3.8h7.2L19.5 9v10.2a1.8 1.8 0 0 1-1.8 1.8H7a2.5 2.5 0 0 1-2.5-2.5V6.3A2.5 2.5 0 0 1 7 3.8Z" stroke="currentColor" stroke-width="1.8"/><path d="M14 4v5h5M8 14l2.2 2.2L16 10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        ProStick
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#features">Features</a><a href="#showcase">Explore</a><a href="#install">How it works</a><a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary apk-link" href="#download">Download APK <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </div>
     </div>
-    <p>Tap a sticker to hear it.</p>
-  </div>
-</div>
-<section>
-  <h2>Three kinds of stickers</h2>
-  <div class="kinds">
-    <div><h3>Sound stickers</h3><p>Pick a video. The sticker keeps the video’s own sound.</p></div>
-    <div><h3>Animated stickers</h3><p>Trim up to 10 seconds, then fit or fill the frame.</p></div>
-    <div><h3>Photo stickers</h3><p>Use your favourite photos. Keep up to 30 stickers in a pack.</p></div>
-  </div>
-</section>
-<section id="install">
-  <h2>How to install</h2>
-  <ol>
-    <li>Tap Download APK.</li>
-    <li>Open the downloaded ProStick.apk file.</li>
-    <li>If Android asks, allow your browser to install apps.</li>
-    <li>Tap Install, then open ProStick.</li>
-  </ol>
-</section>
-<section>
-  <h2>Your privacy</h2>
-  <details open><summary>Where are my stickers saved?</summary><p>Inside the app on your phone.</p></details>
-  <details><summary>Does the app upload my photos?</summary><p>No. ProStick has no internet permission.</p></details>
-  <details><summary>Do I need an account?</summary><p>No account, no ads and no tracking.</p></details>
-  <details><summary>Who can see my packs?</summary><p>A pack goes to WhatsApp only when you add it. WhatsApp’s own policy applies there.</p></details>
-</section>
-<div class="end"><h2>Make your first sound sticker</h2><a class="dl apk">Download APK</a></div>
-</main>
-<footer>Made by Harsha. ProStick is not affiliated with or endorsed by WhatsApp.</footer>
-</div>
-<script>
-// CHANGE THIS: put your GitHub username and repository name here
-const APK_URL = "https://github.com/USERNAME/REPO/releases/latest/download/ProStick.apk";
-document.querySelectorAll(".apk").forEach(a => a.href = APK_URL);
-let audio;
-document.querySelectorAll(".st").forEach(b => b.onclick = () => {
-  b.classList.remove("on"); void b.offsetWidth; b.classList.add("on");
-  audio = audio || new (window.AudioContext || window.webkitAudioContext)();
-  [1, 1.25, 1.5].forEach((m, i) => {
-    const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime + i * .09;
-    o.type = "triangle"; o.frequency.value = b.dataset.n * m;
-    g.gain.setValueAtTime(.18, t); g.gain.exponentialRampToValueAtTime(.001, t + .25);
-    o.connect(g).connect(audio.destination); o.start(t); o.stop(t + .26);
-  });
-});
-</script>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow"><i></i> Make every chat yours</span>
+          <h1>Stickers with a little <span>more life.</span></h1>
+          <p class="hero-copy">Turn your favourite moments into photo, animated and sound stickers for WhatsApp. Make something that feels unmistakably you.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary apk-link" href="#download">Get ProStick <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="btn btn-ghost" href="#features">Discover features <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="hero-note"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Android 7.0+ <span>·</span> No account required</div>
+        </div>
+        <div class="visual" aria-label="Preview of ProStick sticker packs">
+          <div class="visual-glow"></div><div class="orbit"></div>
+          <div class="float-card float-one"><span class="float-icon">🎬</span><span><strong>Sound on</strong><small>Your video, your audio</small></span><span class="sound-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="phone-top"><span>9:41</span><span>● ● ●</span></div>
+              <div class="phone-title">My stickers ✨</div><div class="phone-sub">Your moments, sticker-sized.</div>
+              <div class="phone-tabs"><span>All stickers</span><span>Animated</span><span>Sound</span></div>
+              <div class="sticker-grid">
+                <div class="sticker">🐸<small>♪</small></div><div class="sticker">🥑<small>✦</small></div>
+                <div class="sticker">💖<small>↗</small></div><div class="sticker">😎<small>♪</small></div>
+              </div>
+              <div class="phone-bottom">＋ Create a sticker</div>
+            </div>
+          </div>
+          <div class="float-card float-two"><span class="float-icon">✨</span><span><strong>Your style</strong><small>Made in a few taps</small></span></div>
+        </div>
+      </section>
+
+      <div class="trust-row">
+        <span><strong>Made for creativity</strong></span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Photo stickers</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Animated stickers</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Sound stickers</span>
+      </div>
+
+      <section id="features">
+        <div class="section-head reveal">
+          <span class="kicker">What you can create</span>
+          <h2>Not just stickers.<br>Little moments of you.</h2>
+          <p class="section-desc">From a favourite photo to a video moment with its original sound, turn everyday moments into something worth sending.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-11Z" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="9" r="1.5" stroke="currentColor" stroke-width="1.7"/><path d="m5 17 5-5 3 3 2-2 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Photo stickers</h3><p>Pick your favourite photos and turn them into stickers for your chats.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="m8 5 11 7-11 7V5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 4v16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>Animated stickers</h3><p>Trim a video up to 10 seconds and choose how it fits the sticker frame.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M8 7v10m8-13v16M4 10v4m16-4v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>Sound stickers</h3><p>Make a video sticker that keeps the video's own sound for a richer moment.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase" id="showcase">
+        <div class="showcase-art reveal" aria-hidden="true">
+          <span class="spark a">✦</span><span class="spark b">✧</span><span class="spark c">✦</span>
+          <div class="big-sticker">🥹</div>
+        </div>
+        <div class="showcase-copy reveal">
+          <span class="kicker">Your chat, your energy</span>
+          <h2>Give your reactions a personality.</h2>
+          <p>That laugh. That dramatic reaction. That one video your friends never stop replaying. Make it a sticker and bring it into the conversation.</p>
+          <ul class="check-list">
+            <li><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Create sticker packs on your phone</li>
+            <li><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Keep up to 30 stickers in a pack</li>
+            <li><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Add your pack to WhatsApp when you're ready</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="install">
+        <div class="section-head reveal">
+          <span class="kicker">Easy to get started</span>
+          <h2>Your next favourite sticker<br>is a few taps away.</h2>
+          <p class="section-desc">Download the Android app and start making stickers from the moments already on your phone.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal"><h3>Download ProStick</h3><p>Get the APK from the official download link below.</p></article>
+          <article class="step reveal"><h3>Install the app</h3><p>Open the downloaded APK. If prompted, allow your browser to install this app.</p></article>
+          <article class="step reveal"><h3>Create & share</h3><p>Make a sticker pack and add it to WhatsApp to use in your chats.</p></article>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <div class="privacy reveal">
+          <div><span class="kicker">Your moments stay yours</span><h2>Made with privacy in mind.</h2><p>ProStick is designed to make stickers on your phone without asking you to create an account.</p></div>
+          <div class="privacy-points">
+            <div><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z" stroke="currentColor" stroke-width="1.7"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg> Stickers are saved inside the app on your phone</div>
+            <div><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16v12H4zM8 7V5h8v2" stroke="currentColor" stroke-width="1.7"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg> No account required</div>
+            <div><svg viewBox="0 0 24 24" fill="none"><path d="M4 4 20 20M10.6 10.6a2 2 0 0 0 2.8 2.8M9.9 5.2A10.8 10.8 0 0 1 12 5c5 0 8.5 4.5 9 7-.2 1-.9 2.1-1.9 3.1M6.2 6.2C3.9 7.8 2.3 10 2 12c.5 2.5 4 7 10 7 1 0 2-.2 2.9-.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg> Your photos are not uploaded by ProStick</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="section-head reveal"><span class="kicker">Good to know</span><h2>Questions, answered.</h2></div>
+        <div class="faq reveal">
+          <details><summary>Which Android versions are supported?</summary><p>ProStick supports Android 7.0 and newer.</p></details>
+          <details><summary>Can I make stickers from videos?</summary><p>Yes. You can trim a video up to 10 seconds for an animated sticker. Sound stickers can keep the video's own sound.</p></details>
+          <details><summary>How many stickers can I add to a pack?</summary><p>You can keep up to 30 stickers in a pack.</p></details>
+          <details><summary>Does ProStick upload my photos?</summary><p>No. Your photos are not uploaded by ProStick. When you add a pack to WhatsApp, WhatsApp's own policies apply.</p></details>
+          <details><summary>Why isn't sticker sound playing in WhatsApp?</summary><p>Sound sticker support depends on your WhatsApp version and compatibility. Make sure WhatsApp is up to date.</p></details>
+        </div>
+      </section>
+
+      <section id="download">
+        <div class="final-cta reveal">
+          <span class="kicker">Ready when you are</span>
+          <h2>Make something worth sending.</h2>
+          <p>Bring your photos, videos and favourite sounds into your chats with ProStick.</p>
+          <a class="btn btn-primary apk-link" href="#download">Download ProStick APK <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="hero-note" style="justify-content:center">Android 7.0 and newer <span>·</span> Version 1.0</div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3.8h7.2L19.5 9v10.2a1.8 1.8 0 0 1-1.8 1.8H7a2.5 2.5 0 0 1-2.5-2.5V6.3A2.5 2.5 0 0 1 7 3.8Z" stroke="currentColor" stroke-width="1.8"/><path d="M14 4v5h5M8 14l2.2 2.2L16 10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>ProStick</a>
+      <span>Made with creativity. ProStick is not affiliated with or endorsed by WhatsApp.</span>
+      <div class="footer-links"><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // Replace this with the direct APK URL from your GitHub Release.
+    const APK_URL = "https://github.com/USERNAME/REPO/releases/latest/download/ProStick.apk";
+
+    document.querySelectorAll(".apk-link").forEach(link => {
+      link.href = APK_URL;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+    });
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
+  </script>
 </body>
 </html>
